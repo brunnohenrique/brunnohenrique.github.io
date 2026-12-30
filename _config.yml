@@ -3,16 +3,16 @@ repository: brunnohenrique/brunnohenrique.github.io
 favicon: images/favicon.ico
 url: https://brunnohenrique.github.io
 description: >-
-  Senior Software Engineer with 10+ years of experience building scalable SaaS
-  platforms, REST APIs, and fullstack applications using Ruby on Rails, React,
-  Vue.js, PostgreSQL, and cloud technologies.
+  Tech Lead and Senior Software Engineer in Brazil, building backend systems,
+  APIs and third-party integrations with Ruby on Rails, GraphQL and PostgreSQL.
+  Currently at Intuit, working remotely with teams in the US.
 
 # Content configuration version
 version: 2
 
 # Personal info
 name: Brunno Henrique de Souza
-title: Senior Software Engineer building scalable products and REST APIs
+title: Tech Lead & Senior Software Engineer | Backend, APIs and integrations
 email: brunnohenrique.ti@gmail.com
 phone: +55 (62) 99951-9395
 
@@ -39,13 +39,13 @@ additional_links:
 # About Section
 about_profile_image: images/profile.png
 about_content: | # this will include new lines to allow paragraphs
-  **Senior Software Engineer** at **Intuit** with **10+ years** in the industry. Based in **Brazil**, I collaborate with **distributed teams** worldwide on product development and **REST API** architecture—shipping reliable software that matters to users and the business.
+  I've been building software since 2009, and for most of that time my home has been the backend: APIs, databases, business rules and the integrations that connect one system to another. Today I'm a **Senior Software Engineer at Intuit**, working remotely from Brazil with teams in the US on **QuickBooks Online**.
 
-  My career spans **startups, SaaS, and enterprise**, where I’ve helped design and evolve systems, modernize applications, and raise engineering quality. I combine deep hands-on work with experience in technology leadership and entrepreneurship.
+  Before Intuit I spent three years at **GoCo.io**, an HR and payroll platform, and before that I ran my own company for eight years, building software and consulting for telecom businesses. Earlier still, I led a small team that rebuilt a telecom company's system from scratch. So I've seen software from both sides: as the person who writes the code, and as the person who has to keep the whole thing running and answer for it.
 
-  **Strong experience with:** <mark>Ruby on Rails</mark>, <mark>REST APIs</mark>, <mark>PostgreSQL</mark> & <mark>MySQL</mark>, <mark>JavaScript</mark> / <mark>React</mark> / <mark>Vue.js</mark>, <mark>Cloud</mark> (AWS, DigitalOcean, Heroku), <mark>Docker</mark>, <mark>Git</mark> & Agile workflows, and <mark>fullstack web development</mark>.
+  My core stack is <mark>Ruby on Rails</mark>, <mark>REST APIs</mark>, <mark>GraphQL</mark> and <mark>PostgreSQL</mark>, with <mark>React</mark> and <mark>Vue.js</mark> on the front end when needed — these days, with AI helping, I move across the full stack comfortably. I care about systems that are clear to read, safe to change and honest about what happens when an integration fails.
 
-  I enjoy complex technical problems, improving developer experience, and clear, maintainable architecture.
+  Outside my main role, I'm open to conversations about **technology consulting, side projects and co-founding** something interesting.
 
 content:
   - title: Experience
@@ -55,67 +55,61 @@ content:
         title: Intuit
         sub_title: Senior Software Engineer
         caption: May 2025 — Present · Mountain View, California (Remote)
-        quote: QuickBooks Online — cloud accounting and business software powered by Intuit.
+        quote: QuickBooks Online — cloud accounting and business software.
         description: |
-          - Developing scalable product features and REST APIs
-          - Modern software architecture and backend systems
-          - Collaboration with distributed engineering teams
-          - Product reliability and engineering best practices
-          - Strong knowledge of GraphQL
-          - Distributed systems
-          - AI-driven projects
-          - Solid PostgreSQL patterns and deep understanding
-          - Third-party integrations
-          - Driving key engineering initiatives
+          I work on the Talent Acquisition side of QuickBooks, mostly where our systems talk to other companies' systems.
+
+          - Lead the Checkr integration end to end: triggering background checks, syncing statuses and results back, and handling maintenance and incidents when something breaks
+          - Build API and MCP (Model Context Protocol) integrations with third-party partners
+          - Work on distributed, highly scalable backend systems, with GraphQL and REST APIs over PostgreSQL
+          - Ship product features with distributed engineering teams, with an eye on reliability — integrations fail, and the system has to behave well when they do
 
       - layout: left
         title: GoCo.io
         sub_title: Software Engineer
         caption: Apr 2022 — May 2025 · Houston, Texas (Remote)
-        quote: HR management software for people operations, payroll, and benefits.
+        quote: HR software for people operations, payroll and benefits.
         description: |
-          - Strong, solid Ruby on Rails API monolith
-          - GraphQL and REST APIs
-          - PostgreSQL
-          - Principal driver for key initiatives
-          - Third-party integrations
+          Three years on a large, solid Ruby on Rails API monolith serving HR teams, with GraphQL and REST APIs over PostgreSQL.
+
+          - Drove key initiatives as principal driver, from design through delivery
+          - Built and maintained integrations with third-party partners, including Workato
+          - Maintained and improved the State Tax area of the product
+          - Worked on integrating and importing team data and State Tax data into the platform
 
       - layout: left
         title: Tech Telecom
         sub_title: Founding Principal
         caption: Jul 2016 — May 2024 · Goiás, Brazil (hybrid)
-        quote: Startup focused on mobile phone management through software solutions.
+        quote: My own company, serving telecom businesses.
         description: |
-          - Software architecture and development
-          - Business operations and technical leadership
-          - Telecommunications management
-          - Client support and product evolution
+          I founded Tech Telecom to serve companies in the telecom space, and I ran everything myself for eight years.
 
-          Technologies: <mark>Ruby on Rails</mark>, <mark>PostgreSQL</mark>, <mark>JavaScript</mark>, <mark>jQuery</mark>, <mark>HTML/CSS</mark>, <mark>Git</mark>, <mark>DigitalOcean</mark>
+          - Provided technology consulting and the software itself as a service to client companies
+          - Ran the automated process together with each client, end to end: architecture, development, operations, support and product evolution
+          - Built and evolved the product with <mark>Ruby on Rails</mark>, <mark>PostgreSQL</mark>, <mark>JavaScript</mark> and <mark>DigitalOcean</mark>
 
       - layout: left
         title: ESL Sistemas
         sub_title: Software Engineer
         caption: Jun 2021 — Mar 2022 · São Paulo, Brazil (remote)
-        quote: Brazilian software company focused on transportation and logistics (TMS) — fleet, freight, and operations in the cloud.
+        quote: Transportation and logistics software (TMS) — fleet, freight and operations in the cloud.
         description: |
-          - Built and maintained product features end to end on a <mark>Ruby on Rails</mark> backend and <mark>Vue.js</mark> SPA
-          - Implemented <mark>GraphQL</mark> in the Rails API for the frontend to query and mutate data
-          - Modeled data and tuned queries in <mark>PostgreSQL</mark> for reliable reads and writes
-          - Used <mark>Docker</mark> for consistent local and deployment environments
-          - Worked across the stack with a focus on clear interfaces between backend and UI
+          - Built and maintained features end to end, Ruby on Rails on the backend and a Vue.js single-page app on the front
+          - Implemented GraphQL in the Rails API so the frontend could query and mutate data cleanly
+          - Modeled data and tuned PostgreSQL queries for reliable reads and writes
+          - Used Docker to keep local and deployment environments consistent
 
       - layout: left
         title: ao3
         sub_title: Software Engineer
         caption: Dec 2020 — Jun 2021 · São Paulo, Brazil (remote)
-        quote: Platform for Brazilian electronic fiscal documents (NF-e) and ongoing compliance with tax authority rules.
+        quote: Electronic fiscal documents (NF-e) and tax compliance for Brazilian companies.
         description: |
-          Large monolithic platform with **70k+ active users**.
+          A large monolithic platform with **70k+ active users**, where the rules change whenever the tax authority says so.
 
-          - Maintenance and feature development
-          - Government rule updates
-          - Fullstack Ruby on Rails development
+          - Built features and maintained the platform full stack, Ruby on Rails and React
+          - Implemented government rule updates as fiscal legislation changed
 
           Technologies: <mark>Ruby on Rails</mark>, <mark>React</mark>, <mark>JavaScript</mark>, <mark>MySQL</mark>, <mark>AWS</mark>
 
@@ -123,48 +117,41 @@ content:
         title: Codeminer42
         sub_title: Software Engineer
         caption: Feb 2020 — Nov 2020 · Goiás, Brazil (on-site)
-        quote: Brazilian software consultancy — engineers embedded with client teams to ship and maintain production systems.
+        quote: Brazilian software consultancy.
         description: |
-          Outsourced developer allocated to client projects.
+          Worked embedded with client teams, shipping and maintaining production systems in Ruby on Rails.
 
           Technologies: <mark>Ruby on Rails</mark>, <mark>SQL</mark>, <mark>Git</mark>, <mark>JavaScript</mark>, <mark>HTML/CSS</mark>, <mark>Heroku</mark>
 
       - layout: left
         title: Tempo Telecom
-        sub_title: IT Manager
+        sub_title: IT Manager & Software Architect
         caption: Apr 2013 — Feb 2015 · Goiás, Brazil (on-site)
-        quote: Telecommunications company — internal IT, software delivery, and rollout of business systems.
+        quote: Telecommunications company.
         description: |
-          - Led internal software development initiatives
-          - Managed software implementation projects
-          - Coordinated technology strategy and systems deployment
+          This is where I started leading people. I built a team of six developers and, as IT manager and software architect, led the complete rebuild of the company's software. We delivered it running in production with **25k active clients**.
 
-          Technologies: <mark>COBIT</mark>, <mark>PMBOK</mark>, <mark>PostgreSQL</mark>, <mark>Ruby on Rails</mark>
+          Technologies: <mark>Ruby on Rails</mark>, <mark>PostgreSQL</mark>, <mark>COBIT</mark>, <mark>PMBOK</mark>
 
-  - title: Featured Projects
+  - title: What I do best
     layout: list
     content:
       - layout: left
-        title: SaaS, payroll & HR platforms
-        quote: High-scale product surfaces and integrations
+        title: Integrations that have to work
+        quote: APIs, MCP and third-party partners
         description: |
-          - **Focus:** Reliable backends, business rules, and integrations for complex domains
-          - **Stack:** Ruby on Rails, PostgreSQL, REST APIs, cloud (AWS, Heroku, DigitalOcean)
-          - **Architecture:** API-first design, pragmatic monoliths, scalable service boundaries where it matters
-          - **Impact:** Platforms supporting many thousands of users; emphasis on API quality and operational stability
+          Background checks at Intuit, Workato and partner integrations at GoCo, data imports that can't lose records. I design integrations assuming the other side will be slow, will change and will occasionally fail — and I make sure the system recovers cleanly when it does.
 
       - layout: left
-        title: REST APIs & enterprise-style delivery
-        quote: From startups to large engineering orgs
+        title: Building products, and running them
+        quote: From first version to daily operation
         description: |
-          - **Focus:** End-to-end feature delivery, modernization, and maintainability
-          - **Practices:** Agile/Scrum, code review, observability-minded changes, collaboration across time zones
-          - **Outcome:** Systems that are easier to evolve and safer to ship
+          Eight years running my own software company, a ground-up rebuild serving 25k clients at Tempo Telecom, and platforms with 70k+ users at ao3. I like owning a problem end to end, not just my ticket in it.
 
   - title: Tech Stack
     layout: text
     content: |
-      **Ruby on Rails** · **React** · **Vue.js** · **PostgreSQL** · **Docker** · **AWS** · **REST APIs** · **GitHub Actions**
+      **Ruby on Rails** · **REST APIs** · **GraphQL** · **PostgreSQL** · **React** · **Vue.js** · **Docker** · **AWS** · **MCP integrations** · **GitHub Actions**
 
   - title: Certifications
     layout: text
@@ -190,7 +177,12 @@ content:
       - layout: left
         title: Backend
         description: |
-          <mark>Ruby on Rails</mark>, <mark>REST APIs</mark>, <mark>PostgreSQL</mark>, <mark>MySQL</mark>, <mark>MVC architecture</mark>
+          <mark>Ruby on Rails</mark>, <mark>REST APIs</mark>, <mark>GraphQL</mark>, <mark>PostgreSQL</mark>, <mark>MySQL</mark>, <mark>distributed systems</mark>, <mark>software architecture</mark>
+
+      - layout: left
+        title: Integrations & AI
+        description: |
+          <mark>third-party API integrations</mark>, <mark>MCP (Model Context Protocol)</mark>, <mark>Workato</mark>, <mark>data import & sync</mark>, <mark>AI-assisted development</mark>
 
       - layout: left
         title: Frontend
@@ -200,21 +192,21 @@ content:
       - layout: left
         title: DevOps & Cloud
         description: |
-          <mark>Docker</mark>, <mark>AWS</mark>, <mark>DigitalOcean</mark>, <mark>Heroku</mark>, <mark>Git</mark>
+          <mark>Docker</mark>, <mark>AWS</mark>, <mark>DigitalOcean</mark>, <mark>Heroku</mark>, <mark>Git</mark>, <mark>GitHub Actions</mark>
 
       - layout: left
-        title: Methodologies
+        title: Leadership
         description: |
-          <mark>Agile</mark>, <mark>Scrum</mark>, <mark>software architecture</mark>, <mark>product engineering</mark>
+          <mark>tech lead</mark>, <mark>team leadership</mark>, <mark>technology consulting</mark>, <mark>Agile</mark>, <mark>Scrum</mark>, <mark>product engineering</mark>
 
       - layout: left
         title: Languages
         description: |
-          Portuguese: <mark>Native or bilingual</mark>
+          Portuguese: <mark>Native</mark>
 
-          English: <mark>Native or bilingual</mark>
+          English: <mark>Fluent (technical)</mark>
 
-          Spanish: <mark>Professional working</mark>
+          Spanish: <mark>Beginner</mark>
 
 # Footer
 footer_show_references: true
